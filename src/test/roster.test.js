@@ -102,9 +102,10 @@ describe('roster', () => {
     it('imports a valid custom roster', async () => {
         renderApp()
 
-        await importFile(JSON.stringify([customWrestler]), () => expect(customRosterNames()).toEqual(['Imported Star']))
-
-        expect(wrestlerCount()).toBe(total + 1)
+        await importFile(JSON.stringify([customWrestler]), () => {
+            expect(customRosterNames()).toEqual(['Imported Star'])
+            expect(wrestlerCount()).toBe(total + 1)
+        })
     })
 
     it('rejects a file with missing fields', async () => {
