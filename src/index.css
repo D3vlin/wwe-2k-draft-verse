@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Apply hover styles on touch screens too: the card buttons are only reachable that way. */
+@custom-variant hover (&:hover);
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-blue-600: #2563eb;
+  --color-gray-500: #6b7280;
+  --color-gray-800: #1f2937;
+  --color-red-400: #f87171;
+  --color-red-600: #dc2626;
+  --color-slate-200: #e2e8f0;
+  --color-slate-400: #94a3b8;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+  --color-violet-800: #5b21b6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-400: #9ca3af;
+}
+
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input[type='file']::file-selector-button {
+    margin-inline-end: 4px;
+    padding: 1px 6px;
+    border: 2px outset buttonborder;
+    background-color: buttonface;
+    color: buttontext;
+  }
+
+  input::placeholder {
+    color: var(--color-gray-400);
+  }
+}

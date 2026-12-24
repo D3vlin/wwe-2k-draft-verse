@@ -55,14 +55,14 @@ function WrestlerForm({ setOpenModal }: { setOpenModal: () => void }) {
             <div className="flex justify-between gap-2">
                 <label htmlFor="name" className="font-light">Name:</label>
                 <input
-                    className="bg-slate-600 text-white font-bold px-1 rounded-tl-lg rounded-tr-lg focus:outline-none"
+                    className="bg-slate-600 text-white font-bold px-1 rounded-tl-lg rounded-tr-lg focus:outline-hidden"
                     type="text" id="name" name="name" placeholder="Custom Wrestler" required
                 />
             </div>
             <div className="flex justify-between gap-2">
                 <label htmlFor="media" className="font-light">Media:</label>
                 <input
-                    className="bg-slate-600 text-white font-bold px-1 rounded-tl-lg rounded-tr-lg focus:outline-none"
+                    className="bg-slate-600 text-white font-bold px-1 rounded-tl-lg rounded-tr-lg focus:outline-hidden"
                     type="number" min='50' max='99' id="media" name="media" placeholder="50" required
                     onBlur={(event) => {
                         const input = event.currentTarget
