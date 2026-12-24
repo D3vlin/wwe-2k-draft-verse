@@ -23,4 +23,9 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(appVersion()),
   },
+  test: {
+    environment: 'jsdom',
+    setupFiles: './src/test/setup.js',
+    testTimeout: 20000,
+  },
 })
