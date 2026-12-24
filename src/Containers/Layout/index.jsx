@@ -1,6 +1,7 @@
 /* eslint react/prop-types: "off" */
 import { useState } from "react"
 import { Button } from "../../Components/Button"
+import { VersionBadge } from "../../Components/VersionBadge"
 import { DraftSideMenu } from "../DraftSideMenu"
 import { WrestlerInfoSideMenu } from "../../Components/WrestlerInfoSideMenu"
 
@@ -27,6 +28,7 @@ const Layout = ({ children }) => {
             {children}
             <DraftSideMenu showDraftMenu={showDraftMenu} onCloseMenu={() => setShowDraftMenu(false)} />
             <WrestlerInfoSideMenu />
+            <VersionBadge />
         </div>
     )
 }

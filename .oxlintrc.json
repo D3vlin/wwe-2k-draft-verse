@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "oxc"],
+  "env": { "browser": true, "es2020": true },
+  "globals": { "__APP_VERSION__": "readonly" },
+  "rules": {
+    "no-undef": "error",
+    "no-empty": "error",
+    "no-redeclare": "error",
+    "no-case-declarations": "error",
+    "no-fallthrough": "error",
+    "no-prototype-builtins": "error",
+    "no-unexpected-multiline": "error",
+    "react/display-name": "error",
+    "react/no-unknown-property": "error",
+    "react/no-unescaped-entities": "error",
+    "react/jsx-no-comment-textnodes": "error",
+    "react/require-render-return": "error",
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  },
+  "ignorePatterns": ["dist"]
+}
