@@ -25,7 +25,7 @@ jobs:
       - name: Require a version tag
         run: |
           if [ -z "$(git tag --list 'v*')" ]; then
-            echo "::error::Falta el tag inicial v0.0.0: git tag v0.0.0 ed82d70 && git push origin v0.0.0"
+            echo "::error::Falta un tag de versión inicial (v*)."
             exit 1
           fi
 
