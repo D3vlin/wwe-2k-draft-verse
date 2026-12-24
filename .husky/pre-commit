@@ -1,0 +1,2 @@
+# Blocks a commit when build, lint or tests fail.
+pnpm run verify >&2 || { echo "[pre-commit] BLOQUEADO: 'pnpm run verify' falla." >&2; exit 1; }

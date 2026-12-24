@@ -1,0 +1,10 @@
+# Blocks direct pushes to main and dev. Creating dev the first time is allowed.
+while read -r local_ref local_sha remote_ref remote_sha; do
+  case "$remote_ref" in
+    refs/heads/main) ;;
+    refs/heads/dev) case "$remote_sha" in *[!0]*) ;; *) continue ;; esac ;;
+    *) continue ;;
+  esac
+  echo "[pre-push] BLOQUEADO: no se hace push directo a ${remote_ref#refs/heads/}. Sube tu rama y abre un pull request." >&2
+  exit 1
+done
