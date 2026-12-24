@@ -43,7 +43,7 @@ const Home = () => {
                         <div key={index} className="flex flex-col relative bg-slate-800 rounded-lg mb-6">
                             <div className="flex justify-between">
                                 <input
-                                    className="w-1/2 text-black rounded-tl-lg rounded-tr-lg focus:outline-none"
+                                    className="w-1/2 bg-white text-black rounded-tl-lg rounded-tr-lg focus:outline-hidden"
                                     type="text" defaultValue={`New Show #${index + 1}`}
                                 />
                                 <h3 className="w-1/2 text-center">Roster Size {show.length}</h3>
@@ -56,7 +56,7 @@ const Home = () => {
                             {
                                 (context.activeShow !== index) && (
                                     <div
-                                        className="absolute inset-0 bg-gray-500 bg-opacity-50 cursor-pointer"
+                                        className="absolute inset-0 bg-gray-500/50 cursor-pointer"
                                         onClick={() => context.setActiveShow(index)}
                                     ></div>
                                 )

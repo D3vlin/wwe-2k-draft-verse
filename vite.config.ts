@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
 function appVersion() {
   try {
@@ -20,7 +21,7 @@ function appVersion() {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), tailwindcss()],
   resolve: {
     alias: Object.fromEntries(
       ['components', 'constants', 'context', 'domain', 'hooks', 'pages'].map((folder) => [`@${folder}`, fileURLToPath(new URL(`./src/${folder}`, import.meta.url))])
